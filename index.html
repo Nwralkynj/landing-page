@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>فتح المحتوى</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+    padding-top: 100px;
+}
+.box {
+    background: white;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #218838;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>🔒 المحتوى مقفول</h2>
+    <p>يرجى إكمال العرض لفتح المحتوى.</p>
+    <button onclick="unlock()">فتح المحتوى</button>
+</div>
+
+<script>
+function unlock(){
+    alert("سيتم توجيهك لإكمال العرض...");
+    // هنا تحط رابط الـ CPA Offer
+    window.location.href = "https://example.com";
+}
+</script>
+
+</body>
+</html>
